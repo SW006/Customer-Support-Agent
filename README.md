@@ -33,5 +33,4 @@ Chat UI ✔ · tool-using agent ✔ · RAG with citations ✔ · verified order 
 ## Known limitations
 Rule-based language understanding: unusual phrasing may fall back to the FAQ search or an escalation ticket. English only. No photo upload (the agent asks for a description). Not deployed; local run only.
 
-## Not included (must be done by the team)
-Demo video (3-5 min), the GitHub push, and optional deployment. Suggested demo script: see `docs/TEST_REPORT.md` scenarios P01, P03, P04, P05, P07, P08 plus the admin approval of a cancellation.
+
