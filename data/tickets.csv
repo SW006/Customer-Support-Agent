@@ -1,0 +1,81 @@
+ticket_id,order_id,customer_id,category,priority,status,summary,assigned_to,created_date
+TKT-0001,NC-1112,C0052,Refund request,Medium,Resolved,Refund request for USB-C Hub reviewed and closed by finance,Sana (Finance),2026-10-10
+TKT-0002,NC-1124,C0004,Refund request,Medium,Pending Approval,Customer requests refund for Mouse; awaiting finance approval,Sana (Finance),2026-10-18
+TKT-0003,NC-1136,C0016,Product information,Low,Resolved,Customer asks about compatibility of Wireless Headphones,Hira (Support),2026-10-22
+TKT-0004,NC-1064,C0004,Cancellation,Medium,Resolved,Cancellation of USB-C Hub order approved by operations; order cancelled,Usman (Operations),2026-10-25
+TKT-0005,NC-1040,C0040,Cancellation,Medium,Resolved,Cancellation of Desk Lamp order approved by operations; order cancelled,Usman (Operations),2026-10-29
+TKT-0006,NC-1138,C0018,Delivery delay,Medium,Resolved,"Laptop Stand was late; delivered after follow-up, customer informed",Usman (Operations),2026-11-01
+TKT-0007,,C0031,Payment issue,High,Open,Card payment failed at checkout; no order created,Unassigned,2026-11-03
+TKT-0008,NC-1054,C0054,Refund request,Medium,In Progress,Customer requests refund for Desk Lamp; awaiting finance approval,Sana (Finance),2026-11-05
+TKT-0009,NC-1118,C0058,Payment issue,High,Open,Customer reports duplicate payment attempt for Keyboard,Unassigned,2026-11-05
+TKT-0010,NC-1058,C0058,Cancellation,Medium,Resolved,Cancellation of Laptop Stand order approved by operations; order cancelled,Usman (Operations),2026-11-06
+TKT-0011,NC-1090,C0030,Delivery delay,Medium,Resolved,"Desk Lamp was late; delivered after follow-up, customer informed",Usman (Operations),2026-11-08
+TKT-0012,NC-1120,C0060,Damaged item,High,In Progress,Customer reports Webcam broken on arrival,Hira (Support),2026-11-08
+TKT-0013,NC-1042,C0042,Delivery delay,Medium,Open,Customer asks why Keyboard has not arrived; past estimated delivery date,Unassigned,2026-11-09
+TKT-0014,NC-1046,C0046,Payment issue,High,Resolved,Customer reports duplicate payment attempt for Keyboard,Sana (Finance),2026-11-09
+TKT-0015,,C0054,Product information,Low,Resolved,Customer asks which keyboard models are in stock,Bilal (Support),2026-11-10
+TKT-0016,NC-1108,C0048,Refund request,Medium,Resolved,Refund request for Wireless Headphones reviewed and closed by finance,Sana (Finance),2026-11-10
+TKT-0017,NC-1011,C0011,Damaged item,High,Open,USB-C Hub arrived damaged; customer shared photo evidence,Unassigned,2026-11-11
+TKT-0018,NC-1028,C0028,Payment issue,High,Resolved,Payment failed at checkout for Keyboard; customer charged once,Sana (Finance),2026-11-11
+TKT-0019,,C0060,Payment issue,High,In Progress,Card payment failed at checkout; no order created,Sana (Finance),2026-11-12
+TKT-0020,NC-1021,C0021,Delivery delay,Medium,In Progress,Customer asks why Desk Lamp has not arrived; past estimated delivery date,Usman (Operations),2026-11-13
+TKT-0021,NC-1053,C0053,Refund request,Medium,Pending Approval,Customer requests refund for Desk Lamp; awaiting finance approval,Sana (Finance),2026-11-13
+TKT-0022,NC-1105,C0045,Product information,Low,Resolved,Customer asks about compatibility of Webcam,Ayesha (Support),2026-11-13
+TKT-0023,NC-1117,C0057,Delivery delay,Medium,Open,Customer asks why Webcam has not arrived; past estimated delivery date,Unassigned,2026-11-13
+TKT-0024,NC-1048,C0048,Wrong item,Medium,Resolved,Customer received a different product instead of Keyboard,Ayesha (Support),2026-11-14
+TKT-0025,NC-1017,C0017,Return request,Medium,In Progress,Customer wants to return unopened Laptop Stand; return under review,Bilal (Support),2026-11-15
+TKT-0026,NC-1029,C0029,Wrong item,Medium,In Progress,Wrong variant of Wireless Headphones delivered,Hira (Support),2026-11-15
+TKT-0027,NC-1035,C0035,Return request,Medium,Pending Approval,Customer wants to return unopened Mouse; return under review,Hira (Support),2026-11-15
+TKT-0028,NC-1047,C0047,Damaged item,High,Open,Customer reports Laptop Stand broken on arrival,Unassigned,2026-11-15
+TKT-0029,NC-1066,C0006,Damaged item,High,Resolved,Keyboard arrived damaged; customer shared photo evidence,Hira (Support),2026-11-15
+TKT-0030,NC-1072,C0012,Return request,Medium,Resolved,Return request for USB-C Hub declined: outside 7-day window; customer informed,Bilal (Support),2026-11-15
+TKT-0031,NC-1086,C0026,Product information,Low,Resolved,Customer asks about features of Laptop Stand,Ayesha (Support),2026-11-15
+TKT-0032,NC-1101,C0041,Wrong item,Medium,In Progress,Customer received a different product instead of Webcam,Bilal (Support),2026-11-15
+TKT-0033,NC-1010,C0010,Cancellation,Medium,Resolved,Cancellation of Mouse order approved by operations; order cancelled,Usman (Operations),2026-11-16
+TKT-0034,NC-1049,C0049,Product information,Low,Open,Customer asks about compatibility of Webcam,Unassigned,2026-11-16
+TKT-0035,NC-1052,C0052,Cancellation,Medium,Resolved,Cancellation of Desk Lamp order approved by operations; order cancelled,Usman (Operations),2026-11-16
+TKT-0036,NC-1097,C0037,Cancellation,Medium,Pending Approval,Customer requests cancellation of Laptop Stand order before dispatch; awaiting approval,Usman (Operations),2026-11-16
+TKT-0037,NC-1130,C0010,Refund request,Medium,Resolved,Refund request for Laptop Stand reviewed and closed by finance,Sana (Finance),2026-11-16
+TKT-0038,,C0039,Product information,Low,Resolved,Customer asks whether webcams include a privacy cover,Ayesha (Support),2026-11-17
+TKT-0039,NC-1024,C0024,Product information,Low,Resolved,Customer asks about features of Laptop Stand,Ayesha (Support),2026-11-17
+TKT-0040,NC-1045,C0045,Delivery delay,Medium,Open,Webcam still not delivered; customer requests an update,Unassigned,2026-11-17
+TKT-0041,NC-1077,C0017,Damaged item,High,Resolved,Laptop Stand arrived damaged; customer shared photo evidence,Bilal (Support),2026-11-17
+TKT-0042,NC-1078,C0018,Wrong item,Medium,Open,Wrong variant of Laptop Stand delivered,Unassigned,2026-11-17
+TKT-0043,NC-1093,C0033,Delivery delay,Medium,In Progress,Customer asks why Wireless Headphones has not arrived; past estimated delivery date,Usman (Operations),2026-11-17
+TKT-0044,NC-1137,C0017,Refund request,Medium,Pending Approval,Customer requests refund for Webcam; awaiting finance approval,Sana (Finance),2026-11-17
+TKT-0045,NC-1143,C0023,Wrong item,Medium,Open,Wrong variant of Mouse delivered,Unassigned,2026-11-17
+TKT-0046,NC-1150,C0030,Wrong item,Medium,Resolved,Wrong variant of Laptop Stand delivered,Hira (Support),2026-11-17
+TKT-0047,,C0004,Payment issue,High,Open,Card payment failed at checkout; no order created,Unassigned,2026-11-18
+TKT-0048,,C0031,Product information,Low,Open,Customer asks which keyboard models are in stock,Unassigned,2026-11-18
+TKT-0049,NC-1005,C0005,Damaged item,High,Resolved,Customer reports USB-C Hub broken on arrival,Hira (Support),2026-11-18
+TKT-0050,NC-1019,C0019,Cancellation,Medium,Pending Approval,Customer requests cancellation of Desk Lamp order before dispatch; awaiting approval,Usman (Operations),2026-11-18
+TKT-0051,NC-1071,C0011,Damaged item,High,In Progress,Customer reports Laptop Stand broken on arrival,Bilal (Support),2026-11-18
+TKT-0052,NC-1084,C0024,Damaged item,High,Open,Customer reports Mouse broken on arrival,Unassigned,2026-11-18
+TKT-0053,NC-1113,C0053,Return request,Medium,In Progress,Customer wants to return unopened Desk Lamp; return under review,Ayesha (Support),2026-11-18
+TKT-0054,NC-1119,C0059,Refund request,Medium,In Progress,Customer requests refund for Webcam; awaiting finance approval,Sana (Finance),2026-11-18
+TKT-0055,NC-1126,C0006,Return request,Medium,Resolved,Return request for Keyboard declined: outside 7-day window; customer informed,Hira (Support),2026-11-18
+TKT-0056,NC-1006,C0006,Wrong item,Medium,Open,Customer received a different product instead of Desk Lamp,Unassigned,2026-11-19
+TKT-0057,NC-1009,C0009,Delivery delay,Medium,Open,Webcam still not delivered; customer requests an update,Unassigned,2026-11-19
+TKT-0058,NC-1023,C0023,Return request,Medium,Pending Approval,Customer wants to return unopened Webcam; return under review,Ayesha (Support),2026-11-19
+TKT-0059,NC-1025,C0025,Cancellation,Medium,Pending Approval,Customer requests cancellation of Mouse order before dispatch; awaiting approval,Usman (Operations),2026-11-19
+TKT-0060,NC-1031,C0031,Cancellation,Medium,Pending Approval,Customer requests cancellation of USB-C Hub order before dispatch; awaiting approval,Usman (Operations),2026-11-19
+TKT-0061,NC-1032,C0032,Product information,Low,Resolved,Customer asks about compatibility of USB-C Hub,Hira (Support),2026-11-19
+TKT-0062,NC-1033,C0033,Delivery delay,Medium,Open,Customer asks why Laptop Stand has not arrived; past estimated delivery date,Unassigned,2026-11-19
+TKT-0063,NC-1036,C0036,Damaged item,High,Open,Wireless Headphones arrived damaged; customer shared photo evidence,Unassigned,2026-11-19
+TKT-0064,NC-1059,C0059,Wrong item,Medium,Open,Wrong variant of Wireless Headphones delivered,Unassigned,2026-11-19
+TKT-0065,NC-1061,C0001,Product information,Low,Open,Customer asks about compatibility of Webcam,Unassigned,2026-11-19
+TKT-0066,NC-1067,C0007,Cancellation,Medium,Pending Approval,Customer requests cancellation of Laptop Stand order before dispatch; awaiting approval,Usman (Operations),2026-11-19
+TKT-0067,NC-1075,C0015,Delivery delay,Medium,In Progress,Wireless Headphones still not delivered; customer requests an update,Usman (Operations),2026-11-19
+TKT-0068,NC-1083,C0023,Refund request,Medium,Pending Approval,Customer requests refund for Laptop Stand; awaiting finance approval,Sana (Finance),2026-11-19
+TKT-0069,NC-1085,C0025,Payment issue,High,In Progress,Payment failed at checkout for Desk Lamp; customer charged once,Sana (Finance),2026-11-19
+TKT-0070,NC-1089,C0029,Return request,Medium,In Progress,Customer wants to return unopened USB-C Hub; return under review,Hira (Support),2026-11-19
+TKT-0071,NC-1132,C0012,Refund request,Medium,Pending Approval,Customer requests refund for Keyboard; awaiting finance approval,Sana (Finance),2026-11-19
+TKT-0072,NC-1149,C0029,Wrong item,Medium,Resolved,Customer received a different product instead of Wireless Headphones,Bilal (Support),2026-11-19
+TKT-0073,NC-1012,C0012,Damaged item,High,In Progress,Customer reports USB-C Hub broken on arrival,Ayesha (Support),2026-11-20
+TKT-0074,NC-1043,C0043,Payment issue,High,In Progress,Customer reports duplicate payment attempt for Laptop Stand,Sana (Finance),2026-11-20
+TKT-0075,NC-1073,C0013,Payment issue,High,Open,Payment failed at checkout for Mouse; customer charged once,Unassigned,2026-11-20
+TKT-0076,NC-1095,C0035,Return request,Medium,In Progress,Customer wants to return unopened Keyboard; return under review,Bilal (Support),2026-11-20
+TKT-0077,NC-1102,C0042,Wrong item,Medium,In Progress,Wrong variant of Wireless Headphones delivered,Hira (Support),2026-11-20
+TKT-0078,NC-1107,C0047,Return request,Medium,Pending Approval,Customer wants to return unopened USB-C Hub; return under review,Bilal (Support),2026-11-20
+TKT-0079,NC-1109,C0049,Payment issue,High,Open,Payment failed at checkout for Keyboard; customer charged once,Unassigned,2026-11-20
+TKT-0080,NC-1125,C0005,Return request,Medium,Pending Approval,Customer wants to return unopened Laptop Stand; return under review,Bilal (Support),2026-11-20

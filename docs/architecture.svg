@@ -1,0 +1,14 @@
+<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#444"/></marker></defs>
+<g fill="#fff" stroke="#4f46e5" stroke-width="1.5"><rect x="10" y="30" width="140" height="60" rx="8"/><rect x="10" y="200" width="140" height="60" rx="8"/><rect x="200" y="30" width="170" height="230" rx="8"/><rect x="420" y="30" width="150" height="230" rx="8"/><rect x="610" y="30" width="140" height="110" rx="8"/><rect x="610" y="170" width="140" height="90" rx="8"/></g>
+<g fill="#1a2030"><text x="80" y="55" text-anchor="middle" font-weight="700">Customer chat</text><text x="80" y="75" text-anchor="middle">(browser UI)</text>
+<text x="80" y="225" text-anchor="middle" font-weight="700">Admin dashboard</text><text x="80" y="245" text-anchor="middle">approve / reject / log</text>
+<text x="285" y="52" text-anchor="middle" font-weight="700">FastAPI + Agent</text>
+<text x="212" y="80">1 Injection / safety filter</text><text x="212" y="104">2 Intent + entity extraction</text><text x="212" y="128">3 Session memory (order, email)</text><text x="212" y="152">4 Plan: pick tools by policy</text><text x="212" y="176">5 Compose reply from tool</text><text x="224" y="194">results + cited sources</text><text x="212" y="226">Simulation date: 20 Nov 2026</text>
+<text x="495" y="52" text-anchor="middle" font-weight="700">Tool layer (guards)</text>
+<text x="430" y="80">lookup_order (ID+email)</text><text x="430" y="104">find_tickets</text><text x="430" y="128">create_ticket (dedupe,</text><text x="440" y="146">policy priority/status)</text><text x="430" y="170">update_ticket (note only)</text><text x="430" y="194">search_knowledge (BM25)</text><text x="430" y="226">Every call → action_log</text>
+<text x="680" y="52" text-anchor="middle" font-weight="700">SQLite store</text><text x="620" y="78">customers · orders</text><text x="620" y="98">tickets · action_log</text><text x="620" y="118">messages</text>
+<text x="680" y="195" text-anchor="middle" font-weight="700">Knowledge base</text><text x="620" y="220">Policy §1-14 · FAQ 1-30</text><text x="620" y="240">(docs/*.md, cited)</text></g>
+<g stroke="#444" fill="none" stroke-width="1.5" marker-end="url(#a)"><path d="M150 60 H200"/><path d="M370 100 H420"/><path d="M570 80 H610"/><path d="M570 220 H610"/><path d="M150 230 H200"/></g>
+<text x="285" y="295" text-anchor="middle" fill="#b91c1c">Human-only admin functions (approve, resolve, change order status) are NOT callable by the agent</text>
+</svg>
